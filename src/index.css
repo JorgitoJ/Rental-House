@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.5;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    background-color: #fafafa;
+    color: #1e293b;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-orange-400 text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300 cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-3 border-2 border-orange-400 text-orange-400 rounded-full font-semibold hover:bg-gray-50 transition-all duration-300 cursor-pointer;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl font-bold text-center mb-4;
+    color: #1e293b;
+  }
+
+  .section-subtitle {
+    @apply text-center max-w-2xl mx-auto mb-12;
+    color: #64748b;
+  }
+
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-md;
+  }
+
+  .text-secondary {
+    color: #1e293b;
+  }
+
+  .text-secondary-500 {
+    color: #1e293b;
+  }
+
+  .text-secondary-700 {
+    color: #0f172a;
+  }
+
+  .bg-secondary {
+    background-color: #1e293b;
+  }
+
+  .bg-secondary-500 {
+    background-color: #1e293b;
+  }
+
+  .border-secondary {
+    border-color: #1e293b;
+  }
+}
+
+@layer utilities {
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  .smooth-scroll {
+    @apply scroll-smooth;
+  }
+}
